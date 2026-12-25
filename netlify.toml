@@ -1,0 +1,12 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Plain static HTML: there is no framework, package manager or build command.
+# The page is served straight from the repository root.
+[build]
+  publish = "."
+
+# The page isn't named index.html, so serve it at the site's home page.
+[[redirects]]
+  from = "/"
+  to = "/stempel_ktp_aman_offline.html"
+  status = 200
